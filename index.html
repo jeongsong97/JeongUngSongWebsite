@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEONG UNG SONG</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<section id="Home" class="tab-content active-content">
+    <div class="hero">
+        <h1>JEONG UNG SONG</h1>
+        <div class="hero-links">
+            <button class="hero-btn" onclick="openTab(event, 'Creative')">CREATIVE</button>
+            <button class="hero-btn" onclick="openTab(event, 'Producing')">PRODUCING</button>
+            <button class="hero-btn" onclick="openTab(event, 'Neuroscience')">NEUROSCIENCE</button>
+        </div>
+    </div>
+</section>
+
+<nav class="navbar" id="mainNav" style="display: none;">
+    <div class="nav-logo" onclick="openTab(event, 'Home')">JEONG UNG SONG</div>
+    <div class="nav-links">
+        <button class="nav-item" onclick="openTab(event, 'Creative')">CREATIVE</button>
+        <button class="nav-item" onclick="openTab(event, 'Producing')">PRODUCING</button>
+        <button class="nav-item" onclick="openTab(event, 'Neuroscience')">NEUROSCIENCE</button>
+    </div>
+</nav>
+
+<div class="content-wrapper">
+    
+    <div id="Creative" class="tab-content" style="display: none;">
+        <h2 class="section-title">Directing & Writing</h2>
+        <div class="project-showcase">
+
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('creative', 'miso', 4)">
+                    <img src="creative/miso/miso1.jpg" alt="MISO">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>MISO</h3>
+                    <p class="role">Playwright</p>
+                    <p class="description">Developed with the help of <strong>Playwrights' Workshop Montréal</strong>.</p>
+                    <div class="project-funding">
+                        <strong>Grant Support:</strong>
+                        <span>Canada Council for the Arts (Research & Creation)</span>
+                        <span>Edmonton Arts Council (Exploration & Experimentation)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('creative', 'starspawn', 2)">
+                    <img src="creative/starspawn/starspawn1.jpg" alt="Star Spawn">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>STAR SPAWN</h3>
+                    <p class="role">Co-Creator / Director</p>
+                    <p class="description">Developed during the <strong>NextFest Festival (2023)</strong>.</p>
+                    <div class="credits-list">
+                        <strong>Team:</strong>
+                        <div>Co-Created with Erik Richards</div>
+                        <div>Stage Manager: Frances Bundy</div>
+                        <div>Additional Voices: Max Hanic</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('creative/chanzo/chanzo', 3, '.jpg')">
+                    <img src="creative/chanzo/chanzo1.jpg" alt="Chanzo Gallery">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>CHANZO</h3>
+                    <p class="role">Director | Written by Mūkonzi Musyoki</p>
+                    <p class="description">Presented at the <strong>Edmonton International Fringe Festival (2021)</strong> through ReadyGo Theatre.</p>
+                    <div class="credits-list">
+                        <strong>Cast:</strong>
+                        <div>Shingai David Madawo</div>
+                        <div>Jasmine Hopfe</div>
+                        <div>Onika Henry</div>
+                        <div class="team-spacer"></div>
+                        <strong>Creative Team:</strong>
+                        <div>Assistant Director: Ana Mullino</div>
+                        <div>Stage Manager: Sherry Alvaro</div>
+                        <div>Set & Props: Anthony Hunchak</div>
+                        <div>Sound Design: Madi May</div>
+                        <div>Lighting Design: Ana Mullino</div>
+                        <div>Poster Design: Ewan Phillips</div>
+                    </div>
+                    <div class="project-funding">
+                        <strong>Grant Support:</strong>
+                        <span>Edmonton Arts Council (Cultural Diversity)</span>
+                        <span>APIRG Event Funding</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('creative/constellations/constellations', 1)">
+                    <img src="creative/constellations/constellations1.jpg" alt="Constellations Gallery">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>CONSTELLATIONS</h3>
+                    <p class="role">Director | Written by Nick Payne</p>
+                    <p class="description">Presented at the <strong>Edmonton International Fringe Festival (2019)</strong>.</p>
+                    <div class="credits-list">
+                        <strong>Cast:</strong>
+                        <div>Silverius Matteri</div>
+                        <div>Priya Narine</div>
+                        <div class="team-spacer"></div>
+                        <strong>Creative Team:</strong>
+                        <div>Stage Manager: Stacy Boardman</div>
+                        <div>Sound Design: Erik Richards</div>
+                        <div>Lighting Design: Patrick Beagan</div>
+                        <div>Poster Design: Ewan Phillips</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Producing" class="tab-content" style="display: none;">
+        <h2 class="section-title">Film Production</h2>
+        <div class="project-showcase">
+            
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('producing', 'sexdream', 5)">
+                    <img src="producing/sexdream/sexdream1.jpg" alt="Sex Dream">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>SEX DREAM</h3>
+                    <p class="role">Producer</p>
+                    <p class="description">2026 / 19 min / Documentary / English / Digital<br><strong>Status:</strong> Post-Production</p>
+                    <div class="credits-list">
+                        <strong>Team:</strong>
+                        <div>Directed by Hannah Polinski</div>
+                    </div>
+                    <div class="project-funding">
+                        <strong>Grant Support:</strong>
+                        <span>CALQ (Creation)</span>
+                        <span>Canada Council for the Arts (Explore and Create)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('producing', 'poutine', 3)">
+                    <img src="producing/poutine/poutine1.jpg" alt="Poutine">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>GOODBYE KIMCHI POUTINE</h3>
+                    <p class="role">Producer / Writer / Actor</p>
+                    <p class="description">2025 / 8 min / Fiction / English / Digital</p>
+                    <div class="credits-list">
+                        <strong>Team:</strong>
+                        <div>Director: Andrew The-Anh Luk</div>
+                        <div>DP: Hannah Polinski</div>
+                        <div class="team-spacer"></div>
+                        <div></div>
+                        <strong>Cast:</strong>
+                        <div>Jeong Ung Song</div> 
+                        <div>Nicholas Linh</div> 
+                        <div>Hannah Polinski</div>
+                    </div>
+                </div>
+            </div>
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('producing', 'killer', 3)">
+                    <img src="producing/killer/killer1.jpg" alt="Killer Melody">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>A KILLER MELODY</h3>
+                    <p class="role">Producer</p>
+                    <p class="description">2024 / 5 min / Fiction / English / Digital</p>
+                    <em>Awarded Best Use of Dialogue & Best Original Musical Score (Montreal 48HFP)</em>
+                </p>
+                    <div class="credits-list">
+                        <strong>Team:</strong>
+                        <div>Co-Dir/Writer: Hannah Polinski, Andrew The-Anh Luk</div>
+                        <div>DP: Andrew The-Anh Luk</div>
+                        <div>Gaffer: Vera Oh</div>
+                        <div>Sound Recordist: Belen Tanaka</div>
+                        <div>Location Manager: Malcolm McClintock</div>
+                        <div>Editor: Jonah Ryan-Davis</div>
+                        <div>Sound Design: Jazz Calls Home</div>
+                        <div></div>
+                        <div class="team-spacer"></div>
+                        <strong>Cast:</strong>
+                        <div>Andrew Pham</div>
+                        <div>Laura Mota-Juang</div>
+                        <div>Oliver Ocampo</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-visual" onclick="openAutoGallery('producing', 'upallnight', 3)">
+                    <img src="producing/upallnight/upallnight1.jpg" alt="Up All Night">
+                    <div class="overlay"><span>VIEW GALLERY</span></div>
+                </div>
+                <div class="project-info">
+                    <h3>UP ALL NIGHT</h3>
+                    <p class="role">Producer</p>
+
+                    <p class="description">2023 / 18 min / Fiction / English / Digital</p>
+                    
+                    <div class="credits-list">
+                        <strong>Official Selection:</strong>
+                        <div>Access Asie En Court (2023)</div>
+                        <div>New York Asian Film Festival (2023)</div>
+                        <div>Vancouver Asian Film Festival (2023)</div>
+                        <div>Mulan Film Festival (2023)</div>
+                    </div>
+                    <div class="credits-list">
+                        <strong>Producers:</strong>
+                        <div>Andrew The-Anh Luk, Maruco, Aloh Vera, Jeong Ung Song</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="Neuroscience" class="tab-content" style="display: none;">
+        <h2 class="section-title">Scientific Research</h2>
+        <div class="research-focus">
+            <h3>MSc. Integrated Program in Neuroscience | McGill University 2023</h3>
+            <p><strong>Thesis:</strong> Contrast Detection in Spectrally Pink and White Spatial Noise in Healthy Vision</p>
+            <h3>BSc. Psychology Specialization | University of Alberta 2020</h3>
+            <p><strong>Thesis:</strong> Predicting Movement Using EEG and Simple Machine Learning</p>
+        
+        </div>
+
+        <div class="mini-title">POSTER PRESENTATIONS</div>
+        <div class="award-line"><strong>Canadian Neuroscience Meeting (2023):</strong> Contrast detection in noise in healthy vision and visual snow syndrome</div>
+        <div class="award-line"><strong>McGill Ophthalmology Research Day (2023):</strong> Contrast detection in pink and white spatial noise</div>
+        <div class="award-line"><strong>VHRN Annual Meeting (2022):</strong> Contrast detection efficiency for sinusoidal and square-wave profiles</div>
+        
+        <div class="mini-title">LEADERSHIP & SERVICE</div>
+        <div class="work-grid">
+            <div class="work-card">
+                <h3>NeuroLingo</h3>
+                <p>Communications Officer (2022-2024)</p>
+            </div>
+            <div class="work-card">
+                <h3>McGill Vision Research Journal Club</h3>
+                <p>President (2021-2023)</p>
+            </div>
+            <div class="work-card">
+                <h3>McGill Virtual Reality Initiative</h3>
+                <p>Co-Founder (2021-2023)</p>
+            </div>
+            <div class="work-card">
+                <h3>GSAN</h3>
+                <p>Communications Officer (2021-2022)</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="galleryModal" class="modal">
+    <span class="close" onclick="closeGallery()">&times;</span>
+    <div class="modal-nav-container">
+        <button class="modal-btn" onclick="changeImage(-1)">&#10094;</button>
+        <img class="modal-content" id="modalImg">
+        <button class="modal-btn" onclick="changeImage(1)">&#10095;</button>
+    </div>
+</div>
+
+<script>
+let currentGallery = [];
+let currentIndex = 0;
+
+function openTab(evt, tabName) {
+    const nav = document.getElementById("mainNav");
+    const tabs = document.querySelectorAll(".tab-content");
+    const navItems = document.querySelectorAll(".nav-item");
+
+    tabs.forEach(tab => {
+        tab.style.display = "none";
+        tab.classList.remove("active-content");
+    });
+    navItems.forEach(item => item.classList.remove("active"));
+
+    if (tabName === 'Home') {
+        nav.style.display = "none";
+        document.getElementById("Home").style.display = "flex";
+    } else {
+        nav.style.display = "flex";
+        document.getElementById("Home").style.display = "none";
+        window.scrollTo(0, 0);
+    }
+
+    const targetTab = document.getElementById(tabName);
+    targetTab.style.display = "block";
+    targetTab.classList.add("active-content");
+
+    if (evt.currentTarget.classList.contains('nav-item')) {
+        evt.currentTarget.classList.add("active");
+    }
+}
+
+function openAutoGallery(root, sub, count, ext = '.jpg') {
+    currentGallery = [];
+    for (let i = 1; i <= count; i++) {
+        currentGallery.push(root + '/' + sub + '/' + sub + i + ext);
+    }
+    currentIndex = 0;
+    document.getElementById("galleryModal").style.display = "flex";
+    updateModalImage();
+}
+
+function closeGallery() { document.getElementById("galleryModal").style.display = "none"; }
+function changeImage(step) {
+    currentIndex += step;
+    if (currentIndex >= currentGallery.length) currentIndex = 0;
+    if (currentIndex < 0) currentIndex = currentGallery.length - 1;
+    updateModalImage();
+}
+function updateModalImage() { document.getElementById("modalImg").src = currentGallery[currentIndex]; }
+</script>
+</body>
+</html>

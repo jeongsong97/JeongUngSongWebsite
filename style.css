@@ -1,0 +1,60 @@
+:root {
+    --bg-color: #050505;
+    --text-main: #ffffff;
+    --text-dim: #888;
+    --accent: #222;
+}
+
+body { background-color: var(--bg-color); color: var(--text-main); font-family: 'Inter', sans-serif; margin: 0; overflow-x: hidden; }
+
+/* HERO SECTION */
+#Home.tab-content { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.hero h1 { font-size: 2.5rem; letter-spacing: 12px; font-weight: 200; margin-bottom: 50px; text-align: center; }
+.hero-btn { background: transparent; border: 1px solid var(--accent); color: #fff; padding: 15px 35px; font-size: 0.7rem; letter-spacing: 3px; cursor: pointer; transition: 0.4s; margin: 10px; }
+.hero-btn:hover { background: #fff; color: #000; }
+
+/* NAVBAR */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 25px 60px; position: sticky; top: 0; background: rgba(5,5,5,0.95); z-index: 1000; border-bottom: 1px solid #111; }
+.nav-logo { cursor: pointer; letter-spacing: 3px; font-weight: 700; font-size: 0.8rem; }
+.nav-links { display: flex; gap: 20px; }
+.nav-item { background: none; border: none; color: #555; cursor: pointer; font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; }
+.nav-item.active, .nav-item:hover { color: #fff; }
+
+/* MAIN WRAPPER */
+.content-wrapper { max-width: 1100px; margin: 0 auto; padding: 60px 40px; }
+.tab-content { display: none; width: 100%; }
+.active-content { display: block; animation: fadeIn 0.8s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.section-title { font-size: 0.7rem; letter-spacing: 6px; text-transform: uppercase; color: #555; margin-bottom: 60px; text-align: center; }
+
+/* PROJECT BLOCKS */
+.project-block { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; margin-bottom: 100px; align-items: start; }
+.project-visual { position: relative; cursor: pointer; height: 450px; width: 100%; overflow: hidden; border: 1px solid #111; background: #000; }
+.project-visual img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%); transition: 0.5s; }
+.project-visual:hover img { filter: grayscale(0%); }
+.overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.4); opacity: 0; transition: 0.3s; z-index: 5; }
+.project-visual:hover .overlay { opacity: 1; }
+.overlay span { border: 1px solid #fff; padding: 10px 20px; font-size: 0.6rem; letter-spacing: 2px; }
+
+.project-info h3 { font-size: 2.2rem; margin: 0; font-weight: 200; letter-spacing: 2px; }
+.role { color: #fff; font-size: 0.9rem; margin: 10px 0; border-bottom: 1px solid #222; padding-bottom: 10px; text-transform: uppercase; }
+.description { color: var(--text-dim); font-size: 0.85rem; margin-bottom: 20px; line-height: 1.6; }
+
+/* NEUROSCIENCE */
+.mini-title { font-size: 0.6rem; letter-spacing: 4px; color: #444; margin: 50px 0 20px; text-transform: uppercase; }
+.award-line { padding: 18px 0; border-bottom: 1px solid #111; color: #888; font-size: 0.85rem; }
+.work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.work-card { border-top: 1px solid #222; padding-top: 15px; }
+
+/* MODAL */
+.modal { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.98); justify-content: center; align-items: center; }
+.modal-nav-container { display: flex; align-items: center; width: 90%; justify-content: center; }
+.modal-content { max-width: 85vw; max-height: 85vh; object-fit: contain; }
+.modal-btn { background: none; border: none; color: #fff; font-size: 40px; cursor: pointer; padding: 20px; }
+.close { position: absolute; top: 30px; right: 50px; color: #fff; font-size: 40px; cursor: pointer; }
+
+@media (max-width: 768px) {
+    .project-block, .work-grid { grid-template-columns: 1fr; }
+    .project-visual { height: 300px; }
+}
